@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TURKSHIP | Denizcilik Sanayi ve Ticaret Ltd. Şti.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#06101F',
+                            900: '#091526',
+                            850: '#0C1A2E',
+                            800: '#12243E',
+                        },
+                        brand: {
+                            sky: '#009FE3',
+                            skyDark: '#0082BA',
+                            deep: '#004B73',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-navy-950 text-slate-200 font-sans antialiased flex flex-col min-h-screen selection:bg-[#009FE3] selection:text-white">
+
+    <!-- Üst Bilgi Çubuğu -->
+    <div class="bg-[#040B16] text-slate-400 text-xs py-2.5 border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-3">
+                <span class="inline-flex items-center gap-2 text-slate-200 font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-[#009FE3]"></span>
+                    Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.
+                </span>
+                <span class="hidden lg:inline text-slate-700">|</span>
+                <span class="hidden lg:inline text-slate-400">
+                    <i class="fa-solid fa-location-dot text-[#009FE3] mr-1.5"></i>
+                    Aydıntepe Mah. Sahil Bulvarı, Alize İş Merkezi No: 191/82, Tuzla / İstanbul, 34947
+                </span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+                <a href="tel:+905322854119" class="hover:text-[#009FE3] transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-[#009FE3]"></i> +90 532 285 41 19
+                </a>
+                <a href="tel:+905386421982" class="hover:text-[#009FE3] transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-mobile-screen-button text-[#009FE3]"></i> +90 538 642 19 82
+                </a>
+                <a href="mailto:ibrahim.gokmen@turkship.com.tr" class="hover:text-[#009FE3] transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-[#009FE3]"></i> ibrahim.gokmen@turkship.com.tr
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Üst Menü (Stratejik Logo Yerleşimi 1) -->
+    <header class="bg-navy-900/95 backdrop-blur-md sticky top-0 z-40 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Marka Logosu -->
+                <button type="button" onclick="navigateTo('home')" class="flex items-center gap-3.5 text-left focus:outline-none group">
+                    <div class="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-sm ring-1 ring-[#009FE3]/40 group-hover:scale-105 transition-transform">
+                        <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="TURKSHIP Kurumsal Logo">
+                            <g fill="#009FE3">
+                                <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                            </g>
+                            <g fill="#004B73">
+                                <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-extrabold tracking-tight text-white block leading-none">
+                            TURK<span class="text-[#009FE3]">SHIP</span>
+                        </span>
+                        <span class="text-[11px] font-medium tracking-wider text-slate-400 uppercase block mt-1">
+                            Denizcilik Sanayi ve Ticaret Ltd. Şti.
+                        </span>
+                    </div>
+                </button>
+
+                <!-- Masaüstü 3 Sayfalı Menü -->
+                <nav class="hidden md:flex items-center gap-2">
+                    <button type="button" onclick="navigateTo('home')" id="nav-home" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-[#004B73] text-white border border-[#009FE3]/40 inline-flex items-center gap-2">
+                        <i class="fa-solid fa-ship mr-1.5 text-[#009FE3]"></i> Ana Sayfa &amp; Kurumsal
+                    </button>
+                    <button type="button" onclick="navigateTo('catalog')" id="nav-catalog" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-300 hover:text-white hover:bg-navy-850 border border-transparent inline-flex items-center gap-2">
+                        <i class="fa-solid fa-gears mr-1.5 text-[#009FE3]"></i> Hizmetler &amp; Yedek Parça
+                    </button>
+                    <button type="button" onclick="navigateTo('rfq')" id="nav-rfq" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-300 hover:text-white hover:bg-navy-850 border border-transparent inline-flex items-center gap-2">
+                        <span><i class="fa-solid fa-file-invoice mr-1.5 text-[#009FE3]"></i> Teklif Talebi &amp; İletişim</span>
+                        <span id="rfq-badge-desktop" class="bg-[#009FE3] text-white text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                </nav>
+
+                <!-- Mobil Sağ Kontroller -->
+                <div class="flex items-center gap-2.5 md:hidden">
+                    <button type="button" onclick="navigateTo('rfq')" class="relative p-2.5 rounded-xl bg-navy-850 text-[#009FE3] border border-slate-700" aria-label="Teklif Sepeti">
+                        <i class="fa-solid fa-clipboard-list text-lg"></i>
+                        <span id="rfq-badge-mobile" class="absolute -top-1.5 -right-1.5 bg-[#009FE3] text-white text-[11px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                    <button type="button" onclick="toggleMobileMenu()" class="p-2.5 rounded-xl bg-navy-850 text-white border border-slate-700 hover:bg-navy-800 focus:outline-none" aria-label="Menüyü Aç/Kapat">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-3 pb-4 space-y-2">
+            <button type="button" onclick="navigateTo('home'); toggleMobileMenu();" id="m-nav-home" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold bg-[#004B73] text-white flex items-center gap-2.5">
+                <i class="fa-solid fa-ship text-[#009FE3] w-5"></i> Ana Sayfa &amp; Kurumsal
+            </button>
+            <button type="button" onclick="navigateTo('catalog'); toggleMobileMenu();" id="m-nav-catalog" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-navy-850 flex items-center gap-2.5">
+                <i class="fa-solid fa-gears text-[#009FE3] w-5"></i> Hizmetler &amp; Yedek Parça
+            </button>
+            <button type="button" onclick="navigateTo('rfq'); toggleMobileMenu();" id="m-nav-rfq" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-slate-300 hover:bg-navy-850 flex items-center justify-between">
+                <span class="flex items-center gap-2.5"><i class="fa-solid fa-file-invoice text-[#009FE3] w-5"></i> Teklif Talebi &amp; İletişim</span>
+                <span id="rfq-badge-drawer" class="bg-[#009FE3] text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Bildirim Kutusu -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+    <!-- ANA İÇERİK ALANI -->
+    <main class="flex-grow">
+
+        <!-- ===================================================================== -->
+        <!-- SAYFA 1: ANA SAYFA & KURUMSAL                                         -->
+        <!-- ===================================================================== -->
+        <section id="page-home" class="page-section block">
+
+            <!-- Giriş Vitrini (Stratejik Logo Yerleşimi 2: Arka Plan Filigranı & Marka Mührü) -->
+            <div class="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-br from-[#06101F] via-[#0B1B32] to-[#004B73]/40">
+                <!-- Subtle Background Logo Watermark -->
+                <div class="pointer-events-none absolute -right-24 -top-20 w-[480px] h-[480px] opacity-[0.045]" aria-hidden="true">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <g fill="#009FE3">
+                            <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                            <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                            <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                            <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                            <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                        </g>
+                        <g fill="#FFFFFF">
+                            <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                            <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                            <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                            <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                            <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <!-- Sol Giriş Metni -->
+                        <div class="lg:col-span-6 space-y-6">
+                            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-850 border border-[#009FE3]/35 text-sky-300 text-xs font-semibold tracking-wide">
+                                <span class="w-2 h-2 rounded-full bg-[#009FE3]"></span>
+                                Tuzla / İstanbul Denizcilik ve Teknik Tedarik Merkezi
+                            </div>
+
+                            <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-[1.15]">
+                                Denizcilik <span class="text-[#009FE3]">Teknik Hizmetleri</span>, Yedek Parça ve Tedarik
+                            </h1>
+
+                            <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+                                <strong class="text-white">Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.</strong>; gemi tamir ve bakımı, deniz mühendisliği, yedek parça ve gemi tedariki ile uluslararası ithalat-ihracat alanlarını kapsayan <strong class="text-sky-300">10 resmi denizcilik hizmetiyle</strong> armatör ve gemi işletmecilerine kesintisiz çözüm sunar.
+                            </p>
+
+                            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                                <button type="button" onclick="navigateTo('catalog')" class="px-6 py-3.5 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white font-bold text-sm transition inline-flex items-center justify-center gap-2 shadow-lg shadow-[#009FE3]/20">
+                                    <i class="fa-solid fa-gears"></i> Hizmetler &amp; Yedek Parça Kataloğu
+                                </button>
+                                <button type="button" onclick="navigateTo('rfq')" class="px-6 py-3.5 rounded-xl bg-navy-850 hover:bg-navy-800 text-white font-bold text-sm border border-slate-700 transition inline-flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-file-invoice text-[#009FE3]"></i> Teklif Talebi Oluştur
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Sağ Vitrin Kartı & Kurumsal Mühür -->
+                        <div class="lg:col-span-6">
+                            <div class="relative rounded-2xl overflow-hidden bg-navy-850 border border-slate-700/80 shadow-2xl group">
+                                <div class="aspect-[16/10] w-full overflow-hidden bg-navy-900 relative">
+                                    <img src="images/gemi.png" alt="Cargo Ship at Port"
+                                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1400&q=80';"
+                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent"></div>
+                                    <!-- Yüzen Operasyon Rozetleri -->
+                                    <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                                        <span class="px-3 py-1.5 rounded-xl bg-navy-950/85 backdrop-blur-md border border-[#009FE3]/40 text-xs font-bold text-white inline-flex items-center gap-1.5 shadow-lg">
+                                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Tuzla Tersaneler Bölgesi
+                                        </span>
+                                        <span class="px-3 py-1.5 rounded-xl bg-[#004B73]/90 backdrop-blur-md border border-[#009FE3]/40 text-xs font-bold text-sky-100 inline-flex items-center gap-1.5 shadow-lg">
+                                            <i class="fa-solid fa-certificate text-[#009FE3]"></i> Klas &amp; OEM Standartları
+                                        </span>
+                                    </div>
+                                    <!-- Alt Görsel İçi İstatistik Şeridi -->
+                                    <div class="absolute bottom-3 left-4 right-4 grid grid-cols-3 gap-2">
+                                        <div class="bg-navy-950/85 backdrop-blur-md border border-slate-700/80 rounded-xl p-2.5 text-center">
+                                            <div class="text-sm sm:text-base font-extrabold text-[#009FE3]">10 Hizmet</div>
+                                            <div class="text-[10px] sm:text-[11px] text-slate-300 font-medium">Tam Kapsam Teknik</div>
+                                        </div>
+                                        <div class="bg-navy-950/85 backdrop-blur-md border border-slate-700/80 rounded-xl p-2.5 text-center">
+                                            <div class="text-sm sm:text-base font-extrabold text-white">7/24 Servis</div>
+                                            <div class="text-[10px] sm:text-[11px] text-slate-300 font-medium">Liman &amp; Tersane</div>
+                                        </div>
+                                        <div class="bg-navy-950/85 backdrop-blur-md border border-slate-700/80 rounded-xl p-2.5 text-center">
+                                            <div class="text-sm sm:text-base font-extrabold text-sky-300">Hızlı Sevk</div>
+                                            <div class="text-[10px] sm:text-[11px] text-slate-300 font-medium">Yedek Parça Ağı</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Alt Kurumsal Şerit & Mühür -->
+                                <div class="p-4 sm:p-5 bg-navy-900/95 border-t border-slate-800 flex items-center justify-between gap-4">
+                                    <div class="flex items-center gap-3.5">
+                                        <div class="w-11 h-11 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                                            <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                                <g fill="#009FE3">
+                                                    <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                                    <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                                    <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                                    <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                                    <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                                                </g>
+                                                <g fill="#004B73">
+                                                    <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                                    <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                                    <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                                    <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                                    <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                                                </g>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="text-xs font-bold uppercase tracking-wider text-[#009FE3]">Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.</div>
+                                            <div class="text-sm font-semibold text-white">Tuzla, İstanbul — Teknik Servis &amp; Tedarik</div>
+                                        </div>
+                                    </div>
+                                    <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#004B73]/60 border border-[#009FE3]/30 text-xs font-semibold text-sky-200">
+                                        <i class="fa-solid fa-shield-halved text-[#009FE3]"></i> 7/24 Operasyon
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Temel Gösterge Şeridi -->
+            <div class="border-b border-slate-800/80 bg-navy-900">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-layer-group text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">10</div>
+                                <div class="text-xs font-medium text-slate-400">Resmi Denizcilik Hizmeti</div>
+                            </div>
+                        </div>
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-anchor text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">Tuzla</div>
+                                <div class="text-xs font-medium text-slate-400">İstanbul Tersaneler Bölgesi</div>
+                            </div>
+                        </div>
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-clock text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">7/24</div>
+                                <div class="text-xs font-medium text-slate-400">Teknik Servis &amp; Tedarik</div>
+                            </div>
+                        </div>
+                        <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-[#004B73]/50 border border-[#009FE3]/30 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-globe text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-extrabold text-white">Küresel</div>
+                                <div class="text-xs font-medium text-slate-400">İthalat &amp; İhracat Ağı</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Operasyonel Gücümüz & Saha Vitrinimiz (3'lü Görsel Kart Galerisi) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-4">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Saha Operasyonları &amp; Altyapı</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+                            Operasyonel Gücümüz &amp; Saha Vitrinimiz
+                        </h2>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-xl">
+                        Makine dairesi müdahalelerinden kuru havuz tersane projelerine ve transit yedek parça sevkiyatlarına kadar sahadaki aktif mühendislik çözümlerimiz.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Galeri Kartı 1: Makine Dairesi & Başmühendislik Denetimi -->
+                    <div class="bg-navy-850 rounded-2xl border border-slate-800 hover:border-[#009FE3]/60 overflow-hidden shadow-xl group flex flex-col justify-between transition">
+                        <div>
+                            <div class="aspect-[16/10] w-full overflow-hidden bg-navy-900 relative">
+                                <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=80"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/800x500/0C1A2E/009FE3?text=Makine+Dairesi+ve+Teknik+Servis';"
+                                     alt="Makine Dairesi ve Başmühendislik Denetimi"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
+                                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-950/85 backdrop-blur-md border border-[#009FE3]/40 text-[11px] font-bold text-sky-300">
+                                    Teknik &amp; Mühendislik
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-2.5">
+                                <h3 class="text-lg font-extrabold text-white group-hover:text-[#009FE3] transition">
+                                    Makine Dairesi &amp; Başmühendislik Denetimi
+                                </h3>
+                                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                                    Ana makine, yardımcı jeneratör, pompa ve sevk sistemlerinde yerinde arıza tespiti, planlı bakım ve teknik servis müdahaleleri.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-2">
+                            <span class="text-[11px] font-semibold text-slate-400">Gemi Tamir • Planlı Bakım • Servis</span>
+                            <button type="button" onclick="addServiceToRFQ('Teknik Servis Hizmetleri')" class="px-3.5 py-2 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold transition shrink-0">
+                                + Teklife Ekle
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Galeri Kartı 2: Tersane & Kuru Havuz Operasyonları -->
+                    <div class="bg-navy-850 rounded-2xl border border-slate-800 hover:border-[#009FE3]/60 overflow-hidden shadow-xl group flex flex-col justify-between transition">
+                        <div>
+                            <div class="aspect-[16/10] w-full overflow-hidden bg-navy-900 relative">
+                                <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1000&q=80"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/800x500/0C1A2E/009FE3?text=Tersane+ve+Kuru+Havuz+Operasyonlari';"
+                                     alt="Tersane ve Kuru Havuz Operasyonları"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
+                                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-950/85 backdrop-blur-md border border-[#009FE3]/40 text-[11px] font-bold text-sky-300">
+                                    Sörvey &amp; Deniz Mühendisliği
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-2.5">
+                                <h3 class="text-lg font-extrabold text-white group-hover:text-[#009FE3] transition">
+                                    Tersane &amp; Kuru Havuz Operasyonları
+                                </h3>
+                                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                                    Tuzla tersaneler bölgesinde havuzlama süreci yönetimi, ekipman montajı, klas sörvey denetimleri ve kapsamlı teknik raporlama.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-2">
+                            <span class="text-[11px] font-semibold text-slate-400">Deniz Mühendisliği • Sörvey • Montaj</span>
+                            <button type="button" onclick="addServiceToRFQ('Deniz Mühendisliği')" class="px-3.5 py-2 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold transition shrink-0">
+                                + Teklife Ekle
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Galeri Kartı 3: Yedek Parça & Denizcilik Lojistik Merkezi -->
+                    <div class="bg-navy-850 rounded-2xl border border-slate-800 hover:border-[#009FE3]/60 overflow-hidden shadow-xl group flex flex-col justify-between transition">
+                        <div>
+                            <div class="aspect-[16/10] w-full overflow-hidden bg-navy-900 relative">
+                                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/800x500/0C1A2E/009FE3?text=Yedek+Parca+ve+Lojistik+Merkezi';"
+                                     alt="Yedek Parça ve Denizcilik Lojistik Merkezi"
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
+                                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-navy-950/85 backdrop-blur-md border border-[#009FE3]/40 text-[11px] font-bold text-sky-300">
+                                    Tedarik &amp; Dış Ticaret
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-2.5">
+                                <h3 class="text-lg font-extrabold text-white group-hover:text-[#009FE3] transition">
+                                    Yedek Parça &amp; Denizcilik Lojistik Merkezi
+                                </h3>
+                                <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                                    Orijinal ve OEM standartlarında gemi yedek parçaları, genel güverte-makine malzemeleri ve uluslararası gümrüklü sevkiyat operasyonları.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-2">
+                            <span class="text-[11px] font-semibold text-slate-400">Yedek Parça • İthalat &amp; İhracat</span>
+                            <button type="button" onclick="addServiceToRFQ('Gemi Yedek Parça Tedariki')" class="px-3.5 py-2 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold transition shrink-0">
+                                + Teklife Ekle
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kurumsal Yönetim & Tuzla Merkez Ofis (İki Sütunlu Hizalı Ekip Kartları) -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Yönetim &amp; Merkez Ofis</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+                            Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.
+                        </h2>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-xl">
+                        Deneyimli deniz mühendisliği ve teknik operasyon uzmanlarımız liderliğindeki Tuzla / İstanbul merkez ofisimiz, tüm liman ve tersanelerde hızlı teknik destek sağlamaktadır.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+                    <!-- Kart 1: İbrahim Gökmen -->
+                    <div class="bg-navy-850 rounded-2xl p-6 sm:p-7 border border-slate-800 flex flex-col justify-between gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#009FE3] to-[#004B73] text-white font-extrabold text-lg flex items-center justify-center shrink-0 shadow-md">
+                                        İG
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-extrabold text-white">İbrahim Gökmen</h3>
+                                        <p class="text-sm font-semibold text-[#009FE3]">Başmühendis &amp; Servis Müdürü</p>
+                                    </div>
+                                </div>
+                                <a href="https://www.linkedin.com/in/ibrahim-g%C3%B6kmen-064127195/recent-activity/all/" target="_blank" rel="noopener noreferrer"
+                                   class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-[#009FE3] text-slate-200 hover:text-white border border-slate-700 text-xs font-bold transition inline-flex items-center gap-1.5 shrink-0">
+                                    <i class="fa-brands fa-linkedin text-[#009FE3]"></i> LinkedIn
+                                </a>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800/80 space-y-2.5 text-sm text-slate-300">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mt-1 w-4 text-center"></i>
+                                    <span>Aydıntepe Mah. Sahil Bulvarı, Alize İş Merkezi No: 191/82, Tuzla / İstanbul, 34947</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-phone text-[#009FE3] w-4 text-center"></i>
+                                    <a href="tel:+905322854119" class="hover:text-white font-medium transition">+90 532 285 41 19</a>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-envelope text-[#009FE3] w-4 text-center"></i>
+                                    <a href="mailto:ibrahim.gokmen@turkship.com.tr" class="hover:text-white font-medium transition">ibrahim.gokmen@turkship.com.tr</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-3">
+                            <a href="tel:+905322854119" class="flex-1 py-2.5 px-4 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-phone mr-1.5"></i> Hemen Ara
+                            </a>
+                            <a href="mailto:ibrahim.gokmen@turkship.com.tr" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-slate-200 border border-slate-700 text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-envelope mr-1.5 text-[#009FE3]"></i> E-posta Gönder
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Kart 2: Dursun Emirhan Gökmen -->
+                    <div class="bg-navy-850 rounded-2xl p-6 sm:p-7 border border-slate-800 flex flex-col justify-between gap-6">
+                        <div class="space-y-4">
+                            <div class="flex items-start justify-between gap-4">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#004B73] to-[#009FE3] text-white font-extrabold text-lg flex items-center justify-center shrink-0 shadow-md">
+                                        DG
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-extrabold text-white">Dursun Emirhan Gökmen</h3>
+                                        <p class="text-sm font-semibold text-[#009FE3]">Teknik Operasyon &amp; Yedek Parça Uzmanı</p>
+                                    </div>
+                                </div>
+                                <a href="https://www.linkedin.com/in/dursun-emirhan-g%C3%B6kmen-193523208" target="_blank" rel="noopener noreferrer"
+                                   class="px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-[#009FE3] text-slate-200 hover:text-white border border-slate-700 text-xs font-bold transition inline-flex items-center gap-1.5 shrink-0">
+                                    <i class="fa-brands fa-linkedin text-[#009FE3]"></i> LinkedIn
+                                </a>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-800/80 space-y-2.5 text-sm text-slate-300">
+                                <div class="flex items-start gap-3">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mt-1 w-4 text-center"></i>
+                                    <span>Aydıntepe Mah. Sahil Bulvarı, Alize İş Merkezi No: 191/82, Tuzla / İstanbul, 34947</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-mobile-screen-button text-[#009FE3] w-4 text-center"></i>
+                                    <a href="tel:+905386421982" class="hover:text-white font-medium transition">+90 538 642 19 82</a>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-envelope text-[#009FE3] w-4 text-center"></i>
+                                    <a href="mailto:emirhan.gokmen@turkship.com.tr" class="hover:text-white font-medium transition">emirhan.gokmen@turkship.com.tr</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800/80 flex flex-wrap gap-3">
+                            <a href="tel:+905386421982" class="flex-1 py-2.5 px-4 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-phone mr-1.5"></i> Hemen Ara
+                            </a>
+                            <a href="mailto:emirhan.gokmen@turkship.com.tr" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-slate-200 border border-slate-700 text-xs font-bold text-center transition">
+                                <i class="fa-solid fa-envelope mr-1.5 text-[#009FE3]"></i> E-posta Gönder
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 Resmi Hizmet Özeti -->
+            <div class="bg-navy-900/70 border-t border-slate-800/80 py-16">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Faaliyet Alanlarımız</span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+                                10 Resmi Denizcilik &amp; Tedarik Hizmetimiz
+                            </h2>
+                        </div>
+                        <button type="button" onclick="navigateTo('catalog')" class="px-5 py-2.5 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white text-xs sm:text-sm font-bold transition inline-flex items-center gap-2 self-start md:self-auto">
+                            Tüm Kataloğu İncele <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div id="home-services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <!-- 10 resmi hizmet ile dinamik doldurulur -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SAYFA 2: HİZMETLER & YEDEK PARÇA (TEK BİRLEŞİK KATALOG IZGARASI)       -->
+        <!-- ===================================================================== -->
+        <section id="page-catalog" class="page-section hidden">
+            <!-- Sayfa Başlığı -->
+            <div class="bg-navy-900 border-b border-slate-800 py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Resmi Hizmet Kataloğu</span>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Hizmetler &amp; Yedek Parça</h1>
+                        <p class="text-sm text-slate-400 mt-2 max-w-2xl">
+                            10 resmi denizcilik hizmetimizi kategoriye göre filtreleyin veya arama kutusunu kullanarak tek bir birleşik katalog üzerinden teklif sepetinize ekleyin.
+                        </p>
+                    </div>
+                    <button type="button" onclick="navigateTo('rfq')" class="px-5 py-3 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white font-bold text-sm transition inline-flex items-center gap-2 self-start md:self-auto shrink-0 shadow-lg shadow-[#009FE3]/20">
+                        <i class="fa-solid fa-file-invoice"></i> Teklif Sepetine Git (<span id="catalog-rfq-count">0</span>)
+                    </button>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
+
+                <!-- Kategori Filtre Sekmeleri & Canlı Arama -->
+                <div class="bg-navy-850 p-5 rounded-2xl border border-[#009FE3]/20 shadow-lg">
+                    <div class="flex flex-col lg:flex-row gap-4 justify-between items-stretch lg:items-center">
+                        <div class="flex flex-wrap gap-2" id="category-tabs">
+                            <button type="button" onclick="selectCategory('Tümü')" data-cat="Tümü" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-[#009FE3] text-white">
+                                Tümü (10)
+                            </button>
+                            <button type="button" onclick="selectCategory('Tamir & Bakım')" data-cat="Tamir & Bakım" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700">
+                                Tamir &amp; Bakım (3)
+                            </button>
+                            <button type="button" onclick="selectCategory('Mühendislik & Denetim')" data-cat="Mühendislik & Denetim" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700">
+                                Mühendislik &amp; Denetim (4)
+                            </button>
+                            <button type="button" onclick="selectCategory('Tedarik & Dış Ticaret')" data-cat="Tedarik & Dış Ticaret" class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700">
+                                Tedarik &amp; Dış Ticaret (3)
+                            </button>
+                        </div>
+
+                        <div class="relative w-full lg:w-80">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                            <input type="text" id="service-search" oninput="renderCatalogServices()" placeholder="Hizmet adı veya kapsam ara..."
+                                   class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#009FE3] focus:border-[#009FE3]">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10 Resmi Hizmet Kartı (Tek Birleşik Detaylı Katalog Izgarası) -->
+                <div id="catalog-services-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Dinamik doldurulur -->
+                </div>
+
+                <!-- Boş Arama Durumu -->
+                <div id="no-services-found" class="hidden text-center py-12 bg-navy-850 rounded-2xl border border-slate-800">
+                    <i class="fa-solid fa-magnifying-glass text-3xl text-slate-500 mb-3"></i>
+                    <h3 class="text-base font-bold text-white">Aramanızla eşleşen hizmet bulunamadı</h3>
+                    <button type="button" onclick="resetCatalogFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-[#009FE3] text-white text-xs font-bold">
+                        Filtreleri Sıfırla
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SAYFA 3: TEKLİF TALEBİ & İLETİŞİM                                     -->
+        <!-- ===================================================================== -->
+        <section id="page-rfq" class="page-section hidden">
+            <!-- Sayfa Başlığı -->
+            <div class="bg-navy-900 border-b border-slate-800 py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <span class="text-xs font-bold uppercase tracking-widest text-[#009FE3]">Teklif Talebi &amp; İletişim</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Teklif Talebi &amp; İletişim</h1>
+                    <p class="text-sm text-slate-400 mt-2 max-w-2xl">
+                        10 resmi hizmetimiz arasından seçiminizi teklif sepetinize ekleyin; gemi ve liman bilgilerinizi girerek anında teklif referans numarası oluşturun.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                    <!-- Sol Sütun (8 birim): Antetli Teklif Sepeti + Teklif Talep Formu -->
+                    <div class="lg:col-span-8 space-y-8">
+
+                        <!-- Resmi Form Anteti (Stratejik Logo Yerleşimi 3) + Teklif Sepeti -->
+                        <div class="bg-navy-850 rounded-2xl border border-slate-800 overflow-hidden shadow-lg">
+                            <!-- Resmi Form Anteti -->
+                            <div class="p-6 bg-navy-900 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-12 h-12 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                                        <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="TURKSHIP Resmi Teklif Formu Logosu">
+                                            <g fill="#009FE3">
+                                                <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                                <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                                <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                                <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                                <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                                            </g>
+                                            <g fill="#004B73">
+                                                <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                                <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                                <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                                <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                                <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <span class="text-xs font-bold uppercase tracking-wider text-[#009FE3] block">Resmi Teklif Talep Formu</span>
+                                        <h2 class="text-lg font-extrabold text-white">Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.</h2>
+                                    </div>
+                                </div>
+                                <button type="button" onclick="navigateTo('catalog')" class="text-xs font-bold text-sky-300 hover:text-white transition self-start sm:self-center">
+                                    + Kataloğa Dön
+                                </button>
+                            </div>
+
+                            <div class="p-6 space-y-5">
+                                <!-- Hızlı Hizmet Seçici (10 Resmi Hizmet) -->
+                                <div class="p-4 rounded-xl bg-navy-900 border border-slate-800">
+                                    <label for="rfq-service-select" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                                        10 Resmi Hizmetten Hızlı Ekle
+                                    </label>
+                                    <div class="flex flex-col sm:flex-row gap-3">
+                                        <select id="rfq-service-select" class="flex-grow px-3.5 py-2.5 rounded-xl border border-slate-700 bg-navy-850 text-sm text-white font-medium focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                            <!-- 10 resmi hizmet ile dinamik doldurulur -->
+                                        </select>
+                                        <button type="button" onclick="addFromSelect()" class="px-5 py-2.5 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white text-sm font-bold transition shrink-0 inline-flex items-center justify-center gap-1.5">
+                                            <i class="fa-solid fa-plus"></i> + Teklife Ekle
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Teklif Sepeti Kalemleri -->
+                                <div id="rfq-basket-container" class="space-y-3">
+                                    <!-- Dinamik doldurulur -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Gemi & İletişim Teklif Formu -->
+                        <div class="bg-navy-850 rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-lg">
+                            <h2 class="text-xl font-extrabold text-white mb-1">Gemi &amp; İletişim Bilgileri</h2>
+                            <p class="text-xs text-slate-400 mb-6">
+                                Formu gönderdiğinizde talebiniz için benzersiz bir teklif referans numarası oluşturulur.
+                            </p>
+
+                            <form id="rfq-form" onsubmit="handleRFQSubmit(event)" class="space-y-5">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="vessel-name" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Gemi Adı *</label>
+                                        <input type="text" id="vessel-name" required placeholder="Örn: M/V TURKSHIP"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="imo-number" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">IMO Numarası *</label>
+                                        <input type="text" id="imo-number" required placeholder="Örn: IMO 9345678"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="port-location" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Liman / Tersane Konumu *</label>
+                                        <input type="text" id="port-location" required placeholder="Örn: Tuzla / İstanbul"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="eta-date" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Tahmini Varış Tarihi</label>
+                                        <input type="date" id="eta-date"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                    <div>
+                                        <label for="sender-name" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Ad Soyad / Firma *</label>
+                                        <input type="text" id="sender-name" required placeholder="Adınız veya Firma Adı"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="sender-email" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">E-posta Adresi *</label>
+                                        <input type="email" id="sender-email" required placeholder="ornek@firma.com"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                    <div>
+                                        <label for="sender-phone" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Telefon Numarası *</label>
+                                        <input type="tel" id="sender-phone" required placeholder="+90 5XX XXX XX XX"
+                                               class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]">
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="rfq-notes" class="block text-xs font-bold text-slate-300 uppercase mb-1.5">Teknik Notlar / Parça Numaraları</label>
+                                    <textarea id="rfq-notes" rows="4" placeholder="Ekipman üretici/model bilgisi, orijinal parça numaraları, hizmet kapsamı veya teslimat aralığını belirtiniz..."
+                                              class="w-full px-4 py-3 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-[#009FE3]"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-4 rounded-xl bg-[#009FE3] hover:bg-[#0082BA] text-white font-extrabold text-sm sm:text-base transition inline-flex items-center justify-center gap-2 shadow-lg shadow-[#009FE3]/20">
+                                    <i class="fa-solid fa-paper-plane"></i> Teklif Talebini Gönder
+                                </button>
+                            </form>
+
+                            <!-- Referans Onay Kutusu -->
+                            <div id="rfq-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-[#004B73]/30 border border-[#009FE3]/50 text-white">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-9 h-9 rounded-full bg-[#009FE3] text-white flex items-center justify-center shrink-0 mt-0.5">
+                                        <i class="fa-solid fa-check text-sm"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-extrabold text-base text-white">Teklif Talebiniz Kaydedildi</h3>
+                                        <p id="rfq-confirmation-details" class="text-xs sm:text-sm font-semibold text-sky-300 mt-1"></p>
+                                        <p class="text-xs text-slate-300 mt-1.5">
+                                            Doğrudan sevkiyat ve teknik operasyon iletişimi için <a href="mailto:ibrahim.gokmen@turkship.com.tr" class="underline text-white">ibrahim.gokmen@turkship.com.tr</a> veya <a href="mailto:emirhan.gokmen@turkship.com.tr" class="underline text-white">emirhan.gokmen@turkship.com.tr</a> adreslerinden bize ulaşabilirsiniz.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sağ Sütun (4 birim): Tuzla Merkez Ofis İletişim Kartı -->
+                    <div class="lg:col-span-4 space-y-6">
+                        <div class="bg-navy-850 rounded-2xl p-6 border border-slate-800 space-y-6 shadow-lg">
+                            <div class="border-b border-slate-800 pb-4">
+                                <span class="text-xs font-bold uppercase tracking-wider text-[#009FE3]">Merkez Ofis &amp; İletişim</span>
+                                <h2 class="text-lg font-extrabold text-white mt-1">Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.</h2>
+                            </div>
+
+                            <!-- İbrahim Gökmen -->
+                            <div class="space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-sm font-extrabold text-white">İbrahim Gökmen</span>
+                                    <a href="https://www.linkedin.com/in/ibrahim-g%C3%B6kmen-064127195/recent-activity/all/" target="_blank" rel="noopener noreferrer" class="text-xs text-[#009FE3] hover:underline font-semibold">
+                                        <i class="fa-brands fa-linkedin mr-1"></i>LinkedIn
+                                    </a>
+                                </div>
+                                <div class="text-xs text-sky-300 font-medium">Başmühendis &amp; Servis Müdürü</div>
+                                <p class="text-xs text-slate-400 leading-relaxed pt-1">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mr-1.5"></i>
+                                    Aydıntepe Mah. Sahil Bulvarı, Alize İş Merkezi No: 191/82, Tuzla / İstanbul, 34947
+                                </p>
+                                <div class="pt-1 space-y-1.5 text-xs">
+                                    <a href="tel:+905322854119" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-phone text-[#009FE3] w-4"></i> +90 532 285 41 19
+                                    </a>
+                                    <a href="mailto:ibrahim.gokmen@turkship.com.tr" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-envelope text-[#009FE3] w-4"></i> ibrahim.gokmen@turkship.com.tr
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Dursun Emirhan Gökmen -->
+                            <div class="border-t border-slate-800 pt-5 space-y-2">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-sm font-extrabold text-white">Dursun Emirhan Gökmen</span>
+                                    <a href="https://www.linkedin.com/in/dursun-emirhan-g%C3%B6kmen-193523208" target="_blank" rel="noopener noreferrer" class="text-xs text-[#009FE3] hover:underline font-semibold">
+                                        <i class="fa-brands fa-linkedin mr-1"></i>LinkedIn
+                                    </a>
+                                </div>
+                                <div class="text-xs text-sky-300 font-medium">Teknik Operasyon &amp; Yedek Parça Uzmanı</div>
+                                <p class="text-xs text-slate-400 leading-relaxed pt-1">
+                                    <i class="fa-solid fa-location-dot text-[#009FE3] mr-1.5"></i>
+                                    Aydıntepe Mah. Sahil Bulvarı, Alize İş Merkezi No: 191/82, Tuzla / İstanbul, 34947
+                                </p>
+                                <div class="pt-1 space-y-1.5 text-xs">
+                                    <a href="tel:+905386421982" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-mobile-screen-button text-[#009FE3] w-4"></i> +90 538 642 19 82
+                                    </a>
+                                    <a href="mailto:emirhan.gokmen@turkship.com.tr" class="flex items-center gap-2 text-slate-200 hover:text-[#009FE3]">
+                                        <i class="fa-solid fa-envelope text-[#009FE3] w-4"></i> emirhan.gokmen@turkship.com.tr
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Alt Bilgi (Stratejik Logo Yerleşimi 4) -->
+    <footer class="bg-[#040B16] text-slate-400 border-t border-slate-800/80 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800/80">
+                <!-- Marka Sütunu -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-white p-1.5 flex items-center justify-center shrink-0">
+                            <svg viewBox="0 0 200 200" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="TURKSHIP Alt Bilgi Logosu">
+                                <g fill="#009FE3">
+                                    <path d="M97 10 C97 10 92 22 90 29 C53 34 25 65 25 104 C25 116 28 128 33 138 L97 106 L97 96 L42 123 C38 117 36 110 36 102 C36 69 60 42 91 38 L58 111 L97 91 Z"/>
+                                    <path d="M36 144 L97 113 L97 123 L42 151 C40 149 38 146 36 144 Z"/>
+                                    <path d="M46 156 L97 130 L97 140 L54 162 C51 160 48 158 46 156 Z"/>
+                                    <path d="M59 166 L97 147 L97 157 L69 171 C65 170 62 168 59 166 Z"/>
+                                    <path d="M75 174 L97 163 L97 179 C89 178 82 177 75 174 Z"/>
+                                </g>
+                                <g fill="#004B73">
+                                    <path d="M103 10 C103 10 108 22 110 29 C147 34 175 65 175 104 C175 116 172 128 167 138 L103 106 L103 96 L158 123 C162 117 164 110 164 102 C164 69 140 42 109 38 L142 111 L103 91 Z"/>
+                                    <path d="M164 144 L103 113 L103 123 L158 151 C160 149 162 146 164 144 Z"/>
+                                    <path d="M154 156 L103 130 L103 140 L146 162 C149 160 152 158 154 156 Z"/>
+                                    <path d="M141 166 L103 147 L103 157 L131 171 C135 170 138 168 141 166 Z"/>
+                                    <path d="M125 174 L103 163 L103 179 C111 178 118 177 125 174 Z"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="text-lg font-extrabold text-white block leading-none">
+                                TURK<span class="text-[#009FE3]">SHIP</span>
+                            </span>
+                            <span class="text-[11px] text-slate-400">Denizcilik Sanayi ve Ticaret Ltd. Şti.</span>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed text-slate-400">
+                        Aydıntepe Mah. Sahil Bulvarı, Alize İş Merkezi No: 191/82, Tuzla / İstanbul, 34947
+                    </p>
+                </div>
+
+                <!-- İletişim Sütunu -->
+                <div class="space-y-2 text-xs">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-3">İletişim</h3>
+                    <p>İbrahim Gökmen: <a href="tel:+905322854119" class="text-slate-300 hover:text-[#009FE3]">+90 532 285 41 19</a></p>
+                    <p>Dursun Emirhan Gökmen: <a href="tel:+905386421982" class="text-slate-300 hover:text-[#009FE3]">+90 538 642 19 82</a></p>
+                    <p>E-posta: <a href="mailto:ibrahim.gokmen@turkship.com.tr" class="text-slate-300 hover:text-[#009FE3]">ibrahim.gokmen@turkship.com.tr</a> • <a href="mailto:emirhan.gokmen@turkship.com.tr" class="text-slate-300 hover:text-[#009FE3]">emirhan.gokmen@turkship.com.tr</a></p>
+                </div>
+
+                <!-- Sayfalar Sütunu -->
+                <div class="space-y-2 text-xs">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Sayfalar</h3>
+                    <ul class="space-y-2">
+                        <li><button type="button" onclick="navigateTo('home')" class="hover:text-[#009FE3] transition">Ana Sayfa &amp; Kurumsal</button></li>
+                        <li><button type="button" onclick="navigateTo('catalog')" class="hover:text-[#009FE3] transition">Hizmetler &amp; Yedek Parça</button></li>
+                        <li><button type="button" onclick="navigateTo('rfq')" class="hover:text-[#009FE3] transition">Teklif Talebi &amp; İletişim</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Piri Reis Üniversitesi YBS215 Proje Künyesi -->
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+                <p>&copy; Turkship Denizcilik Sanayi ve Ticaret Ltd. Şti.</p>
+                <div class="px-4 py-2 rounded-xl bg-navy-900 border border-slate-800 text-slate-300 font-medium text-center">
+                    Piri Reis Üniversitesi YBS215 Web Tasarımına Giriş — <strong class="text-white">Sude Ceylin Gökmen &amp; Esmanur Torun</strong>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Uygulama Mantığı (JavaScript) -->
+    <script>
+        // 10 Resmi Hizmet (Acentelik, Yakıt İkmali ve Kumanya Temini Hariç)
+        const OFFICIAL_SERVICES = [
+            {
+                id: 's-01',
+                code: 'TS-HZM-01',
+                name: 'Gemi Tamir ve Onarım',
+                summary: 'Gemi gövde, makine ve yapısal tamir hizmetleri',
+                detailText: 'Kuru havuzlama, rıhtım ve demir yeri süreçlerinde klas kurallarına tam uyumlu olarak yürütülen yapısal çelik, boru devreleri, dümen-pervane donanımı ve ana/yardımcı makine mekanik onarım operasyonlarıdır.',
+                deliverables: [
+                    'Klas onaylı sertifikalı kaynakçılarla gövde sacı yenileme ve yapısal çelik onarımları',
+                    'Deniz suyu, yakıt, buhar ve hidrolik boru devreleri imalatı, yenileme ve basınç testleri',
+                    'Dümen yelpazesi, şaft kovanı, pervane kanadı ve güverte kreyn mekanik revizyonları'
+                ],
+                deliveryArea: 'Tuzla Tersaneler Bölgesi & Demir Yerleri',
+                standard: 'IACS Klas Kuralları & ISO 3834',
+                category: 'Tamir & Bakım',
+                icon: 'fa-hammer',
+                image: 'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-02',
+                code: 'TS-HZM-02',
+                name: 'Gemi Planlı Bakım',
+                summary: 'Planlı ve önleyici gemi bakım operasyonları',
+                detailText: 'Planlı Bakım Sistemi (PMS) takvimine uygun olarak ana ve yardımcı makinelerin çalışma saatine bağlı periyodik bakımları, kestirimci ölçüm kontrolleri ve plansız duruşları önleyen revizyon süreçleridir.',
+                deliverables: [
+                    'Ana makine ve dizel jeneratörlerde silindir kapağı, piston, gömlek ve enjektör revizyonları',
+                    'Pompa, kompresör, separatör ve ısı eşanjörlerinin söküm, temizlik ve sızdırmazlık bakımları',
+                    'Vibrasyon analizi, yağ numunesi takibi ve PMS bakım kayıtlarının dijital raporlanması'
+                ],
+                deliveryArea: 'Tüm Türk Limanları & Tersaneler',
+                standard: 'ISM Kodu & Üretici PMS Prosedürleri',
+                category: 'Tamir & Bakım',
+                icon: 'fa-screwdriver-wrench',
+                image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-03',
+                code: 'TS-HZM-03',
+                name: 'Teknik Servis Hizmetleri',
+                summary: 'Gemi içi mekanik, elektrik ve sistem servis hizmetleri',
+                detailText: 'Liman uğraklarında veya seyir öncesi acil durumlarda gemiye intikal eden mobil teknik servis ekiplerimizle mekanik, elektrik, otomasyon ve yardımcı sistem arızalarına yerinde müdahale edilir.',
+                deliverables: [
+                    '7/24 acil arıza müdahale ekipleriyle liman ve demir yerinde hızlı mekanik onarım',
+                    'Ana tevzi panosu, jeneratör senkronizasyonu, alarm-izleme ve sensör kalibrasyon servisleri',
+                    'Kazan otomasyonu, soğutma/iklimlendirme ve güverte hidrolik kontrol valfi servisleri'
+                ],
+                deliveryArea: 'İstanbul, İzmit Körfezi & Tüm Limanlar',
+                standard: 'SOLAS & Denizcilik Elektrik Standartları',
+                category: 'Tamir & Bakım',
+                icon: 'fa-gears',
+                image: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-04',
+                code: 'TS-HZM-04',
+                name: 'Deniz Mühendisliği',
+                summary: 'Uygulamalı deniz mühendisliği ve sistem arıza tespiti',
+                detailText: 'Karmaşık makine ve gemi sistemlerinde kök neden analizi, çevreci regülasyonlara uyum amaçlı retrofit mühendisliği ve üç boyutlu ölçüm tabanlı imalat projelendirme hizmetleri sunulmaktadır.',
+                deliverables: [
+                    'Balast Suyu Arıtma Sistemi (BWTS) ve egzoz gazı temizleme (Scrubber) retrofit mühendisliği',
+                    '3D lazer tarama ve CAD tabanlı boru izometri ile temel konstrüksiyon çizimleri',
+                    'Yakıt tüketimi optimizasyonu, enerji verimliliği (EEXI/CII) ve kök neden arıza analizi'
+                ],
+                deliveryArea: 'Tuzla Mühendislik Ofisi & Saha Uygulaması',
+                standard: 'MARPOL Ek VI & Klas Onaylı Proje',
+                category: 'Mühendislik & Denetim',
+                icon: 'fa-compass-drafting',
+                image: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-05',
+                code: 'TS-HZM-05',
+                name: 'Ekipman Kurulum ve Montaj',
+                summary: 'Deniz makineleri ve gemi ekipmanları montaj hizmetleri',
+                detailText: 'Yeni inşa ve dönüşüm projelerinde ana/yardımcı makineler, güverte ekipmanları ve arıtma ünitelerinin hassas şaft hizalaması, montajı, soğuk/sıcak devreye alma ve deniz tecrübesi testleri gerçekleştirilir.',
+                deliverables: [
+                    'Lazerli şaft hizalama (alignment) ve epoksi takozlama (chocking) ile makine montajı',
+                    'Güverte vinçleri, ırgat, kapak hidrolik üniteleri ve yangın söndürme sistemleri kurulumu',
+                    'Devreye alma (commissioning), liman kabul testleri (HAT) ve deniz tecrübesi (SAT) eşliği'
+                ],
+                deliveryArea: 'Tersaneler & Donatım Rıhtımları',
+                standard: 'OEM Kurulum Talimatları & Klas Testleri',
+                category: 'Mühendislik & Denetim',
+                icon: 'fa-industry',
+                image: 'https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-06',
+                code: 'TS-HZM-06',
+                name: 'Sörvey, Denetim ve Raporlama',
+                summary: 'Durum değerlendirmesi, sörvey ve teknik raporlama',
+                detailText: 'Armatörler, kiracılar ve sigorta kuruluşları adına gemi alım-satım öncesi kondisyon tespiti, hasar sörveyi, tahribatsız muayene ve klas sörvey hazırlık denetimleri tarafsız biçimde raporlanır.',
+                deliverables: [
+                    'Gemi alım-satım öncesi (Pre-Purchase) makine, gövde ve ambar kondisyon sörveyi',
+                    'Ultrasonik kalınlık ölçümü (UTM) ve tahribatsız muayene (NDT) ile yapısal durum analizi',
+                    'Özel ve ara klas sörveyleri öncesi eksiklik tespiti ve fotoğraflı teknik denetim raporu'
+                ],
+                deliveryArea: 'Yurt İçi & Yurt Dışı Tüm Limanlar',
+                standard: 'IACS & Uluslararası Sörvey Standartları',
+                category: 'Mühendislik & Denetim',
+                icon: 'fa-clipboard-check',
+                image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-07',
+                code: 'TS-HZM-07',
+                name: 'Teknik Danışmanlık',
+                summary: 'Filo operasyonları ve teknik projeler için danışmanlık',
+                detailText: 'Gemi işletmecilerine kuru havuz şartname hazırlığı, tersane seçimi, bütçe kontrolü ve uluslararası denizcilik emniyet-çevre denetimlerine hazırlık süreçlerinde başmühendislik düzeyinde danışmanlık verilir.',
+                deliverables: [
+                    'Kuru havuz tamir şartnamesi hazırlığı, tersane teklif karşılaştırması ve maliyet kontrolü',
+                    'PSC (Liman Devleti Kontrolü), ISM ve ISPS denetimlerine yönelik teknik hazırlık danışmanlığı',
+                    'Havuzlama ve büyük onarım projelerinde armatör temsilciliği (Superintendent) desteği'
+                ],
+                deliveryArea: 'Filo Yönetimi & Tersane Projeleri',
+                standard: 'IMO, ISM / ISPS & Klas Regülasyonları',
+                category: 'Mühendislik & Denetim',
+                icon: 'fa-user-tie',
+                image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-08',
+                code: 'TS-HZM-08',
+                name: 'Gemi Yedek Parça Tedariki',
+                summary: 'Orijinal ve denizcilik standartlarında yedek parça tedariki',
+                detailText: 'Avrupa, Uzak Doğu ve Türkiye üretici ağımız üzerinden ana makine, dizel jeneratör, pompa, separatör ve turboşarj sistemleri için sertifikalı orijinal ve OEM eşdeğer yedek parçalar hızla tedarik edilir.',
+                deliverables: [
+                    '2 zamanlı ve 4 zamanlı ana/yardımcı makineler için piston, segman, yatak ve valf grupları',
+                    'Separatör, hava kompresörü, santrifüj/vidalı pompa ve ısı eşanjörü plakası-conta setleri',
+                    'Parça numarası (Part No) doğrulama, üretici sertifikası ve gemi bordasına direkt teslimat'
+                ],
+                deliveryArea: 'Tuzla Lojistik Merkezi & Dünya Limanları',
+                standard: 'OEM / Klas Sertifikalı & ISO 9001',
+                category: 'Tedarik & Dış Ticaret',
+                icon: 'fa-boxes-stacked',
+                image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-09',
+                code: 'TS-HZM-09',
+                name: 'Gemi Genel Malzeme Tedariki',
+                summary: 'Güverte, makine ve genel gemi malzemeleri tedariki',
+                detailText: 'Gemilerin günlük operasyonel sürekliliği için ihtiyaç duyulan IMPA ve ISSA katalog kodlu güverte, makine dairesi, emniyet ekipmanları ve teknik sarf malzemeleri tek noktadan konsolide edilerek sevk edilir.',
+                deliverables: [
+                    'IMPA / ISSA standartlarında el aletleri, pnömatik ekipmanlar, ölçüm cihazları ve bağlantı elemanları',
+                    'Halat, zincir, kilit, boya-raspa malzemeleri ile güverte ve ambar bakım sarf ürünleri',
+                    'SOLAS onaylı can kurtarma, yangınla mücadele ve kişisel koruyucu donanım (KKD) ikmali'
+                ],
+                deliveryArea: 'Türk Boğazları, Tuzla & Tüm Limanlar',
+                standard: 'IMPA / ISSA Kodlu & SOLAS Onaylı',
+                category: 'Tedarik & Dış Ticaret',
+                icon: 'fa-ship',
+                image: 'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1000&q=80'
+            },
+            {
+                id: 's-10',
+                code: 'TS-HZM-10',
+                name: 'İthalat ve İhracat Operasyonları',
+                summary: 'Uluslararası denizcilik ekipmanları ithalat ve ihracatı',
+                detailText: 'Yurt dışından temin edilen gemi yedek parçalarının transit gümrük işlemleri ile yerli üretim denizcilik ekipmanlarının uluslararası tersane ve armatörlere ihracat lojistiği uçtan uca yönetilir.',
+                deliverables: [
+                    'Gemi kumanyası/yedek parçası (Ship Spares in Transit) statüsünde hızlı transit gümrükleme',
+                    'Hava, deniz ve kara kargo konsolidasyonu ile dünyanın tüm limanlarına kapıdan güverteye sevk',
+                    'Menşe şahadetnamesi, EUR.1, ATR ve klas sertifikaları dahil eksiksiz dış ticaret dokümantasyonu'
+                ],
+                deliveryArea: 'Küresel Hava / Deniz Kargo & Transit Gümrük',
+                standard: 'Uluslararası Gümrük & Dış Ticaret Mevzuatı',
+                category: 'Tedarik & Dış Ticaret',
+                icon: 'fa-globe',
+                image: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80'
+            }
+        ];
+
+        let activeCategory = 'Tümü';
+        let rfqBasket = [];
+
+        // 3-Page SPA Navigation
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page-section').forEach(sec => {
+                sec.classList.add('hidden');
+                sec.classList.remove('block');
+            });
+
+            const target = document.getElementById('page-' + pageId);
+            if (target) {
+                target.classList.remove('hidden');
+                target.classList.add('block');
+            }
+
+            // Desktop Active Tab Styling
+            ['home', 'catalog', 'rfq'].forEach(id => {
+                const btn = document.getElementById('nav-' + id);
+                const mBtn = document.getElementById('m-nav-' + id);
+                if (btn) {
+                    if (id === pageId) {
+                        btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-[#004B73] text-white border border-[#009FE3]/40 inline-flex items-center gap-2';
+                    } else {
+                        btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-semibold transition-all text-slate-300 hover:text-white hover:bg-navy-850 border border-transparent inline-flex items-center gap-2';
+                    }
+                }
+                if (mBtn) {
+                    if (id === pageId) {
+                        mBtn.classList.add('bg-[#004B73]', 'text-white');
+                        mBtn.classList.remove('text-slate-300');
+                    } else {
+                        mBtn.classList.remove('bg-[#004B73]', 'text-white');
+                        mBtn.classList.add('text-slate-300');
+                    }
+                }
+            });
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            if (!menu) return;
+            const isHidden = menu.classList.contains('hidden');
+            if (isHidden) {
+                menu.classList.remove('hidden');
+                if (icon) icon.className = 'fa-solid fa-xmark text-xl';
+            } else {
+                menu.classList.add('hidden');
+                if (icon) icon.className = 'fa-solid fa-bars text-xl';
+            }
+        }
+
+        // Page 1: 10 Official Services Grid
+        function renderHomeServices() {
+            const container = document.getElementById('home-services-grid');
+            if (!container) return;
+
+            container.innerHTML = OFFICIAL_SERVICES.map((srv, idx) => {
+                const escapedName = srv.name.replace(/'/g, "\\'");
+                return `
+                    <div class="bg-navy-850 rounded-2xl p-5 border border-slate-800 hover:border-[#009FE3]/60 transition flex flex-col justify-between gap-4">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 border border-slate-700 text-[#009FE3] flex items-center justify-center shrink-0">
+                                <i class="fa-solid ${srv.icon} text-base"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[11px] font-bold text-[#009FE3] tracking-wider block">${String(idx + 1).padStart(2, '0')} • ${srv.category}</span>
+                                <h3 class="text-base font-extrabold text-white mt-0.5">${srv.name}</h3>
+                                <p class="text-xs font-medium text-slate-400 mt-0.5">${srv.summary}</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="addServiceToRFQ('${escapedName}')"
+                                class="w-full py-2 px-3.5 rounded-xl bg-navy-900 hover:bg-[#004B73] text-slate-200 hover:text-white border border-slate-700 hover:border-[#009FE3]/50 text-xs font-bold transition flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-plus text-[#009FE3]"></i> + Teklife Ekle
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Page 2: Category Filtering & Catalog Cards
+        function selectCategory(category) {
+            activeCategory = category;
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                if (btn.getAttribute('data-cat') === category) {
+                    btn.className = 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-[#009FE3] text-white';
+                } else {
+                    btn.className = 'cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-navy-900 text-slate-300 hover:text-white border border-slate-700';
+                }
+            });
+            renderCatalogServices();
+        }
+
+        function resetCatalogFilters() {
+            const searchInput = document.getElementById('service-search');
+            if (searchInput) searchInput.value = '';
+            selectCategory('Tümü');
+        }
+
+        function renderCatalogServices() {
+            const grid = document.getElementById('catalog-services-grid');
+            const emptyBox = document.getElementById('no-services-found');
+            const searchInput = document.getElementById('service-search');
+            if (!grid || !emptyBox) return;
+
+            const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+            const filtered = OFFICIAL_SERVICES.filter(srv => {
+                const matchesCat = activeCategory === 'Tümü' || srv.category === activeCategory;
+                const matchesDeliverables = srv.deliverables.some(item => item.toLowerCase().includes(query));
+                const matchesQuery = !query ||
+                    srv.name.toLowerCase().includes(query) ||
+                    srv.summary.toLowerCase().includes(query) ||
+                    srv.detailText.toLowerCase().includes(query) ||
+                    srv.code.toLowerCase().includes(query) ||
+                    srv.standard.toLowerCase().includes(query) ||
+                    srv.deliveryArea.toLowerCase().includes(query) ||
+                    srv.category.toLowerCase().includes(query) ||
+                    matchesDeliverables;
+                return matchesCat && matchesQuery;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyBox.classList.remove('hidden');
+                return;
+            }
+
+            emptyBox.classList.add('hidden');
+            grid.innerHTML = filtered.map(srv => {
+                const escapedName = srv.name.replace(/'/g, "\\'");
+                const deliverablesHtml = srv.deliverables.map(item => `
+                    <li class="flex items-start gap-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        <i class="fa-solid fa-circle-check text-[#009FE3] mt-1 shrink-0 text-xs"></i>
+                        <span>${item}</span>
+                    </li>
+                `).join('');
+
+                return `
+                    <article class="bg-navy-850 rounded-2xl border border-slate-800 hover:border-[#009FE3]/60 overflow-hidden transition flex flex-col justify-between group shadow-xl">
+                        <div>
+                            <!-- Görsel Başlık & Rozetler -->
+                            <div class="h-44 sm:h-48 w-full overflow-hidden bg-navy-900 relative">
+                                <img src="${srv.image}"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/800x400/0C1A2E/009FE3?text=TURKSHIP';"
+                                     alt="${srv.name}"
+                                     class="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-850 via-navy-950/35 to-transparent"></div>
+                                <div class="absolute top-3.5 left-4 right-4 flex items-center justify-between gap-2">
+                                    <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-lg bg-navy-950/90 backdrop-blur-md border border-slate-700 text-slate-200 tracking-wider">
+                                        ${srv.code}
+                                    </span>
+                                    <span class="text-[11px] font-bold px-3 py-1 rounded-lg bg-[#004B73]/90 backdrop-blur-md border border-[#009FE3]/40 text-sky-200">
+                                        ${srv.category}
+                                    </span>
+                                </div>
+                                <div class="absolute bottom-3 left-6 flex items-center gap-3">
+                                    <div class="w-11 h-11 rounded-xl bg-navy-900 border border-[#009FE3]/40 text-[#009FE3] flex items-center justify-center shadow-lg">
+                                        <i class="fa-solid ${srv.icon} text-base"></i>
+                                    </div>
+                                    <span class="text-xs font-semibold text-sky-300 bg-navy-950/80 backdrop-blur-sm px-2.5 py-1 rounded-lg border border-slate-800">
+                                        ${srv.summary}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Teknik Açıklama & Kapsam Maddeleri -->
+                            <div class="p-6 space-y-5">
+                                <div>
+                                    <h3 class="text-xl font-extrabold text-white group-hover:text-[#009FE3] transition">${srv.name}</h3>
+                                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2">
+                                        ${srv.detailText}
+                                    </p>
+                                </div>
+
+                                <div class="p-4 rounded-xl bg-navy-900/90 border border-slate-800/90 space-y-2.5">
+                                    <div class="text-[11px] font-bold uppercase tracking-wider text-[#009FE3] flex items-center gap-1.5">
+                                        <i class="fa-solid fa-list-check"></i> Hizmet Kapsamı &amp; Teknik Detaylar
+                                    </div>
+                                    <ul class="space-y-2">
+                                        ${deliverablesHtml}
+                                    </ul>
+                                </div>
+
+                                <!-- Operasyonel Meta Bilgi Şeridi -->
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                                    <div class="p-3 rounded-xl bg-navy-900/70 border border-slate-800">
+                                        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Uygulama Alanı / Teslimat</span>
+                                        <span class="text-xs font-semibold text-white mt-0.5 block">
+                                            <i class="fa-solid fa-location-dot text-[#009FE3] mr-1"></i> ${srv.deliveryArea}
+                                        </span>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-navy-900/70 border border-slate-800">
+                                        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Standart / Uygunluk</span>
+                                        <span class="text-xs font-semibold text-sky-200 mt-0.5 block">
+                                            <i class="fa-solid fa-shield-halved text-[#009FE3] mr-1"></i> ${srv.standard}
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Alt Teklif Ekleme Butonu -->
+                        <div class="px-6 pb-6 pt-1">
+                            <button type="button" onclick="addServiceToRFQ('${escapedName}')"
+                                    class="w-full py-3 px-4 rounded-xl bg-[#004B73] hover:bg-[#009FE3] text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-solid fa-plus"></i> + Teklife Ekle
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Sayfa 3: Hızlı Hizmet Seçici
+        function populateServiceSelect() {
+            const select = document.getElementById('rfq-service-select');
+            if (!select) return;
+            select.innerHTML = OFFICIAL_SERVICES.map(srv =>
+                `<option value="${srv.name}">${srv.name} — ${srv.category}</option>`
+            ).join('');
+        }
+
+        function addFromSelect() {
+            const select = document.getElementById('rfq-service-select');
+            if (!select || !select.value) return;
+            addServiceToRFQ(select.value);
+        }
+
+        // RFQ Basket Operations
+        function addServiceToRFQ(serviceName) {
+            const existing = rfqBasket.find(item => item.name === serviceName);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                rfqBasket.push({ name: serviceName, qty: 1 });
+            }
+            updateBadges();
+            renderRFQBasket();
+            showToast(`"${serviceName}" teklif sepetinize eklendi.`);
+        }
+
+        function changeBasketQty(index, delta) {
+            if (!rfqBasket[index]) return;
+            rfqBasket[index].qty += delta;
+            if (rfqBasket[index].qty <= 0) {
+                rfqBasket.splice(index, 1);
+            }
+            updateBadges();
+            renderRFQBasket();
+        }
+
+        function removeBasketItem(index) {
+            if (!rfqBasket[index]) return;
+            rfqBasket.splice(index, 1);
+            updateBadges();
+            renderRFQBasket();
+        }
+
+        function updateBadges() {
+            const total = rfqBasket.reduce((sum, item) => sum + item.qty, 0);
+            ['rfq-badge-desktop', 'rfq-badge-mobile', 'rfq-badge-drawer', 'catalog-rfq-count'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = total;
+            });
+        }
+
+        function renderRFQBasket() {
+            const container = document.getElementById('rfq-basket-container');
+            if (!container) return;
+
+            if (rfqBasket.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-7 px-4 rounded-xl bg-navy-900 border border-dashed border-slate-700">
+                        <p class="text-sm text-slate-400">
+                            Teklif sepetiniz şu anda boş. Yukarıdaki hızlı seçiciyi kullanarak veya <strong class="text-slate-200">Hizmetler &amp; Yedek Parça</strong> kataloğundan hizmet ekleyebilirsiniz.
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = rfqBasket.map((item, idx) => `
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-navy-900 border border-slate-800">
+                    <div class="font-bold text-sm text-white">${item.name}</div>
+                    <div class="flex items-center gap-2 self-end sm:self-center">
+                        <div class="flex items-center bg-navy-850 border border-slate-700 rounded-lg overflow-hidden">
+                            <button type="button" onclick="changeBasketQty(${idx}, -1)" class="px-2.5 py-1 text-slate-300 hover:bg-navy-800 font-bold" aria-label="Adet Azalt">-</button>
+                            <span class="px-3 py-1 text-xs font-extrabold text-white">${item.qty}</span>
+                            <button type="button" onclick="changeBasketQty(${idx}, 1)" class="px-2.5 py-1 text-slate-300 hover:bg-navy-800 font-bold" aria-label="Adet Artır">+</button>
+                        </div>
+                        <button type="button" onclick="removeBasketItem(${idx})" class="p-2 text-slate-400 hover:text-rose-400 rounded-lg transition" title="Kalemi Sil" aria-label="Kalemi Sil">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Teklif Formu Gönderimi
+        function handleRFQSubmit(event) {
+            event.preventDefault();
+            const vesselName = document.getElementById('vessel-name').value.trim();
+            const imoNumber = document.getElementById('imo-number').value.trim();
+            const portLocation = document.getElementById('port-location').value.trim();
+            const refCode = 'TS-TKL-' + Math.floor(100000 + Math.random() * 900000);
+
+            const box = document.getElementById('rfq-confirmation');
+            const details = document.getElementById('rfq-confirmation-details');
+            if (box && details) {
+                details.textContent = `Referans No: ${refCode} • Gemi: ${vesselName} (${imoNumber}) • Liman: ${portLocation}`;
+                box.classList.remove('hidden');
+            }
+
+            showToast(`Teklif talebiniz oluşturuldu (${refCode}).`);
+            document.getElementById('rfq-form').reset();
+            rfqBasket = [];
+            updateBadges();
+            renderRFQBasket();
+        }
+
+        // Toast Notification
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+            const toast = document.createElement('div');
+            toast.className = 'bg-navy-850 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700 border-l-4 border-l-[#009FE3] text-xs sm:text-sm font-medium flex items-center gap-2.5 pointer-events-auto';
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-[#009FE3]"></i><span>${message}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        // Initialization
+        window.addEventListener('DOMContentLoaded', () => {
+            renderHomeServices();
+            renderCatalogServices();
+            populateServiceSelect();
+            updateBadges();
+            renderRFQBasket();
+        });
+    </script>
+</body>
+</html>
